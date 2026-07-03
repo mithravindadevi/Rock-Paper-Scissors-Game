@@ -31,7 +31,7 @@ Rock-Paper-Scissors/
     ├── rock.png
     ├── paper.png
     └── scissors.png
-``
+```
 
 ## Game Rules
 
