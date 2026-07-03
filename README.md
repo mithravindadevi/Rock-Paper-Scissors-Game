@@ -2,7 +2,7 @@
 
 ## Overview
 
-This project is a simple Rock Paper Scissors game developed using HTML, CSS, and JavaScript. The player competes against the computer, which makes a random choice. The game displays both choices, determines the winner, and keeps track of the scores.
+This project is a simple Rock Paper Scissors game developed using HTML5, CSS, and JavaScript. The player competes against the computer, which makes a random choice. The game displays both choices, determines the winner, and keeps track of the scores.
 
 ## Features
 
